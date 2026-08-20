@@ -38,6 +38,7 @@ Eventually:  Requirement only → Independent design + implement + test
 
 ### JavaScript
 - [x] JS-M-001 — Frequency Counter (Objects + Loop + Counting)
+- [x] JS-M-002 — Frequency Counter Variation (Numbers + Operator Precedence)
 
 ### React
 - [ ] Coming soon
@@ -67,6 +68,14 @@ Eventually:  Requirement only → Independent design + implement + test
 - Status: ✅ Complete
 - Date: Aug 2026
 
+**JS-M-002 — Frequency Counter Variation**
+- File: `#1-FrequencyCounter/frequencyCounter.js` (same function, tested with numbers)
+- Input: `[1, 2, 3, 2, 1, 3, 3]` → `{ '1': 2, '2': 2, '3': 3 }`
+- Concepts: Same counting pattern works for numbers, operator precedence bug encountered and fixed
+- Bug learned: `(a || 0 + 1)` vs `(a || 0) + 1` — parentheses matter!
+- Status: ✅ Complete
+- Date: Aug 2026
+
 ---
 
 ## Current Focus
@@ -78,9 +87,12 @@ JavaScript Micro Tasks — building foundational implementation skills
 - Visual execution tracing helps understand code flow step by step
 - `undefined || 0` pattern: default value when property doesn't exist
 - `frequencies[value] = (frequencies[value] || 0) + 1` — counting pattern
+- **Operator precedence:** `(a || 0 + 1)` evaluates as `a || 1` — always use parentheses correctly!
+- Object keys are always strings in JavaScript, even when using numbers
 
 ## Major Milestones
 
 - [x] Repository initialized
 - [x] Practice framework defined (4-dimension difficulty model)
 - [x] First Micro task completed
+- [x] Second Micro task completed (variation + debugging)
