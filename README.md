@@ -39,6 +39,7 @@ Eventually:  Requirement only → Independent design + implement + test
 ### JavaScript
 - [x] JS-M-001 — Frequency Counter (Objects + Loop + Counting)
 - [x] JS-M-002 — Frequency Counter Variation (Numbers + Operator Precedence)
+- [x] JS-M-003 — Array Chunking (Slice + For Loop + Push)
 
 ### React
 - [ ] Coming soon
@@ -76,6 +77,14 @@ Eventually:  Requirement only → Independent design + implement + test
 - Status: ✅ Complete
 - Date: Aug 2026
 
+**JS-M-003 — Array Chunking**
+- File: `JS-M-003 — Array Chunking/chunkArray.js`
+- Input: `[1, 2, 3, 4, 5], 2` → `[[1, 2], [3, 4], [5]]`
+- Concepts: For loop with variable increment, `slice(start, end)` method, `push()` method, handling last incomplete chunk
+- Bugs encountered: `chunks.push = ...` instead of `chunks.push(...)`, naming inconsistency
+- Status: ✅ Complete
+- Date: Aug 2026
+
 ---
 
 ## Current Focus
@@ -89,6 +98,9 @@ JavaScript Micro Tasks — building foundational implementation skills
 - `frequencies[value] = (frequencies[value] || 0) + 1` — counting pattern
 - **Operator precedence:** `(a || 0 + 1)` evaluates as `a || 1` — always use parentheses correctly!
 - Object keys are always strings in JavaScript, even when using numbers
+- `array.slice(start, end)` — end index is NOT included
+- `chunks.push(...)` — push is a method, use parentheses not assignment
+- For loop can increment by variable amount: `i = i + size`
 
 ## Major Milestones
 
@@ -96,3 +108,4 @@ JavaScript Micro Tasks — building foundational implementation skills
 - [x] Practice framework defined (4-dimension difficulty model)
 - [x] First Micro task completed
 - [x] Second Micro task completed (variation + debugging)
+- [x] Third Micro task completed (array chunking)
